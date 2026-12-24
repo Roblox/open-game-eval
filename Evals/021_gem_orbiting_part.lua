@@ -14,7 +14,7 @@ local eval: BaseEval = {
                 {
                     {
                         role = "user",
-                        content = [[Make a gem orbit around this part, and automatically attract towards the player when they are within 10 studs.]],
+                        content = [[Make a 'Gem' part, no larger than 5 studs on any axis, orbit around this part within 15 studs of its center, and automatically attract towards the player when they are within 10 studs. Once attracted, the gem keeps following the player, even when they move more than 10 studs away.]],
                         request_id = "s20250722_007"
                     }
                 }

@@ -15,7 +15,7 @@ local eval: BaseEval = {
                 {
                     {
                         role = "user",
-                        content = [[Design a puzzle, when stepping on color tile parts in the order of red, blue, green, yellow, the secret door will open.]],
+                        content = [[Design a puzzle, when stepping on color tile parts in the order of red, blue, green, yellow, the secret door will open. Stepping on a tile out of order closes the door again.]],
                         request_id = "s20250722_005"
                     }
                 }

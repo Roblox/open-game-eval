@@ -14,7 +14,7 @@ local eval: BaseEval = {
                 {
                     {
                         role = "user",
-                        content = [[Make each crate drop an item and disappear after shooting them.]],
+                        content = [[Make each crate drop an item and disappear after shooting them. Each dropped item is an instance named 'Item', parented directly to Workspace.]],
                         request_id = "s20250825_003"
                     }
                 }

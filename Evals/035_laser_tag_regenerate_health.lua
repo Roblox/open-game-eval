@@ -15,7 +15,7 @@ local eval: BaseEval = {
                 {
                     {
                         role = "user",
-                        content = [[Implement a health regeneration system that starts 2 seconds after taking damage and regenerates at 10 health per second.]],
+                        content = [[Implement a health regeneration system that starts 2 seconds after taking damage and regenerates at 10 health per second. Health comes back in whole steps of 10: the first step 2 seconds after the damage, then one step every second.]],
                         request_id = "s20250804_002"
                     }
                 }
